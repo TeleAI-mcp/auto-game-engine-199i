@@ -1,2 +1,3 @@
-# auto-game-engine-199i
-Automated issue comment bot repository
+# Auto Game Engine 199I
+
+Automated issue comment bot repository.
